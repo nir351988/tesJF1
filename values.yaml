@@ -1,0 +1,28 @@
+# Disable bundled PostgreSQL
+postgresql:
+  enabled: false
+
+# Configure Google Cloud SQL Connection
+database:
+  type: postgresql
+  driver: org.postgresql.Driver
+  url: "jdbc:postgresql://10.79.0.3:5432/artifactory"
+  user: artifactory_user
+  secrets:
+    password:
+      name: "artifactory-db-secret"
+      key: "db-password"
+
+# Artifactory Master and Join Keys
+artifactory:
+  replicaCount: 1
+  masterKey: "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+  joinKey: "ffffffffffffffffffffffffffffffff"
+
+  resources:
+    requests:
+      cpu: "1000m"
+      memory: "2Gi"
+    limits:
+      cpu: "2000m"
+      memory: "4Gi"
