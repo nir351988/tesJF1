@@ -17,7 +17,7 @@ spec:
           - $git-repo/artifactory/values.yaml
 
     # 2. Your Git repository containing values.yaml
-    - repoURL: https://github.com/YOUR_USERNAME/YOUR_REPO.git
+    - repoURL: https://github.com/nir351988/tesJF1.git
       targetRevision: HEAD
       ref: git-repo
 
